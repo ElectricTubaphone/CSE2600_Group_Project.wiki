@@ -15,6 +15,9 @@ Burnout_Risk_High and Burnout_Risk_Medium are just categorical variables that ar
 
 Institutional_Ban and Institutional_Citations are both categorical variables which interpret the setting Institutional Policy is set to. These correspond to have a ban on AI use, and allowing AI use with citations. There appeared to have a much lesser effect on outputs.
 
+MSE train: 2.642
+MSE test: 2.698
+
 ### **Random Forest**
 Random Forest was chosen to get another perspective on the data. What we got from it was the importance estimations for Predicting AI Dependency.
 
@@ -31,6 +34,8 @@ min_samples_leaf = 1
 
 Which we arrived at with some tuning, but tuning could have been optimized (for example, although increasing min_samples_leaf didn't significantly modify results, is it possible that that's because we didn't adequately adjust the other parameters to make room for a min_sample_leaf change to be substantial?)
 
+The log loss turned out to be -86, although this doesn't definitively rule on how the model performs.
+
 ### **Gradient Boosting**
 Gradient Boosting is a good predictive framework. It was used with the following variables:
 
@@ -41,3 +46,8 @@ n_estimators = 150
 learning_rate = .06125
 max_depth = 4
 min_samples_leaf = 150
+
+The final MSE turned out to be 2.548
+
+## Model Predictive Capabilities
+Overall, it seems that, in the very least for the Gradient Boosting and Linear Model, predictions are relatively capable given the task and the range of the input. What's most lacking is further study into the nature of the data from an interpretive standpoint, for the purpose of policy and social decisions concerning AI usage in schools. This, however, can be ameliorated with more study.
