@@ -18,11 +18,17 @@ The models were evaluated through Mean Squared Error (MSE), which measures the a
 ## ***Gradient Boosting***
 <img width="671" height="659" alt="image" src="https://github.com/user-attachments/assets/8d4676ea-0148-4c4a-9e5b-15e58a9823bc" />
 
+Gradient boosting had the best results in terms of MSE. 
+
 ## ***Random Forest***
 <img width="748" height="455" alt="image" src="https://github.com/user-attachments/assets/8b42366f-7932-4510-b811-4378ace34580" />
 
+Random forest provided useful importance metrics that may be corroborated with the other models.
+
 ## ***Linear Regression***
 <img width="567" height="433" alt="image" src="https://github.com/user-attachments/assets/e829cd94-f6cf-47b7-b00c-f3d6dfcab9b1" />
+
+Linear regression provided a great deal of charts and interpretable information to compare various features of the data and extrapolate insights.
 
 
 Overall, between these three models, Gradient Boosting is found to be the more preferable methodology thanks to it being very good with predictive performance. As a result, Gradient Boosting could help predict AI dependency more accurately. However, Linear Regression is good for its interpretive value and could help explain why anxiety could be a factor to AI dependency.
