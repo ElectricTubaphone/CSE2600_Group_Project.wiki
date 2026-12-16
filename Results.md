@@ -1,1 +1,1 @@
-[Results]
+To evaluate the relationship between AI dependency in students and the academic and psychological factors, we used three machine-learning models: Linear Regression, Random Forest and Gradient Boosting. Each model gave a different outlook on the given dataset.
