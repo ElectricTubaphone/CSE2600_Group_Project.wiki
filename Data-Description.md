@@ -31,4 +31,4 @@ Code: the encoding cells are at the top of each notebook in our [repository](htt
 
 **Believable:** values stay in realistic ranges (GPAs between 1.0 and 4.0, study hours between 1 and 36 per week), and GPA changes modestly over a semester (standard deviation 0.19), as it would for real students.
 
-**Caution:** Kaggle does not say how the data was collected, and the round row count, consecutive IDs and complete columns suggest it may be **simulated**. Dependency, anxiety and burnout are also **self-reported**. We treat our findings as hypotheses to test on documented survey data.
+**Caution:** Kaggle does not say how the data was collected, and the round row count, consecutive IDs and complete columns suggest it may be **simulated**. Dependency, anxiety and burnout are also **self-reported**.
