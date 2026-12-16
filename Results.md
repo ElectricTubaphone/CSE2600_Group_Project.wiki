@@ -30,5 +30,6 @@ Random forest provided useful importance metrics that may be corroborated with t
 
 Linear regression provided a great deal of charts and interpretable information to compare various features of the data and extrapolate insights.
 
+## Overall
 
 Overall, between these three models, Gradient Boosting is found to be the more preferable methodology thanks to it being very good with predictive performance. As a result, Gradient Boosting could help predict AI dependency more accurately. However, Linear Regression is good for its interpretive value and could help explain why anxiety could be a factor to AI dependency.
