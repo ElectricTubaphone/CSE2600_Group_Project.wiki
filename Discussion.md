@@ -1,6 +1,6 @@
 ## Answering our research question
 
-- **What matters most:** burnout risk first and exam anxiety second, in both the random forest and the linear regression. A strict AI ban is associated with slightly lower dependency.
+- **What matters most:** burnout risk first and exam anxiety second, in both the random forest and the linear regression. A strict AI ban is associated with slightly lower perceived AI dependency.
 - **How well we can predict it:** only partly. The best model explains about a quarter of the variation, so these factors identify *groups* of students who tend to rely more on AI, not individuals.
 
 ## What went well
@@ -14,11 +14,10 @@
 
 | Issue | Why it matters | Fix |
 |---|---|---|
-| Linear regression has **no intercept** | The line is forced through zero, so the coefficients are distorted, and the reported R² of 0.83 is inflated (the real value is about 0.20) | Add `sm.add_constant()` before fitting |
-| Random forest uses **all 9 features at every split** (`max_features=9`) | This is bagging, not a true random forest: the trees end up too similar | Set `max_features` to about 3 |
+| Different variables were used | The models used different collections of random variables, making results not perfectly comparable | Standardize random variables in another pass in the data. |
+| Random Forest wasn't well parameterized | Finding the parameters for the random forest model was somewhat rushed, and not given adequate care, ignored for most of the course of things. | Build the random forest model again and find parameters progressively. |
 | Random forest was scored with **log loss** | Log loss is for yes/no outcomes; on a 1–10 rating it gave −86.6, which is meaningless | Use MSE on the out-of-bag predictions |
 | **Different random seeds** (6741 vs. 1234) | The models were tested on different students, so their errors are not strictly comparable | Use one seed for all models |
-| Every winning gradient boosting setting was **at the edge of its grid** | A better model probably exists outside the range searched | Widen the ranges, or use early stopping |
 
 Code: [repository](https://github.com/ElectricTubaphone/CSE2600_Group_Project)
 
@@ -30,4 +29,4 @@ This model should not be used to monitor individual students. If reporting burno
 
 1. **Which comes first, burnout or dependency?** Following the same students over several semesters would show the order.
 2. **Do AI bans actually reduce dependency?** Comparing students before and after a school changes its policy would test the policy's effect directly.
-3. **Does it hold on real data?** Repeating the analysis on a documented survey of real students is the most important next step.
+3. **Does it hold on real data?** Repeating the analysis on a documented survey of real students is the most important next step. Not that the data provided is certainly false. It only might be.
