@@ -13,3 +13,4 @@ Gradient Boosting | Final MSE | 2.548
 ***
 
 The models were evaluated through Mean Squared Error (MSE), which measures the average squared difference between predicted values and actual values. A lower MSE means a model had the better predictive performance. Here, Gradient Boosting and Linear Regression produced values between 2 and 3 on a 10-point dependency scale. Overall, these three models have shown that machine learning can be useful for providing insight between AI dependency as perceived and academic/psychological factors. Where Linear Regression provides an interpretable framework for examining individual relationships, Random Forest offers a second method to estimate feature importance. Meanwhile, Gradient Boosting demonstrates very good results in predictive performance when using MSE.
+<img width="671" height="659" alt="GradientBoosting" src="https://github.com/user-attachments/assets/45b20fd1-1d34-4d4a-8e38-1cc815a86b58" />
