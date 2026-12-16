@@ -16,12 +16,12 @@ We used **"AI Usage and Student Academic Performance Analysis"** from [Kaggle](h
 
 | Step | What we did | Why |
 |---|---|---|
-| Major | STEM=0, Medical=1, Business=2, Humanities=3, Arts=4 | Roughly ordinal data, seeing as the years progress one after the other. |
-| Year | Freshman=1 … Graduate=5 | Year has a natural order |
-| Burnout & policy | Linear regression and gradient boosting: yes/no indicator columns (baselines: Low burnout, Encouraged policy). Random forest: one ordered column (0, 1, 2) | Indicators give each level its own effect in a linear model; trees can split an ordered column at any level |
-| GPA change | `Post_Semester_GPA − Pre_Semester_GPA` | Separates how strong a student was from how their semester went |
-| Anxiety term | `(anxiety − 8)²` if anxiety ≥ 8, else 0 (linear regression) | Lets the anxiety effect curve upward at the top of the scale |
-| Split | 80% training (40,000) / 20% test (10,000) | Measures performance on students the model never saw |
+| Major | STEM=0, Medical=1, Business=2, Humanities=3, Arts=4 | For categorical values, for a random forest, differentiating location based on a rough ordering seems sufficient (though maybe not optimal) |
+| Year | Freshman=1 … Graduate=5 | Roughly ordinal data, seeing as the years progress one after the other. |
+| Burnout & policy | Linear regression and gradient boosting: yes/no indicator columns (baselines: Low burnout, Encouraged policy). Random forest: one ordered column (0, 1, 2) | Used categorical variables to explain different degree of effects between different levels |
+| GPA change | `Post_Semester_GPA − Pre_Semester_GPA` | Measure of change in GPA for the sake of ascertaining whether there is a relationship between AI use and change in grades |
+| Anxiety term | `(anxiety − 8)²` if anxiety ≥ 8, else 0 (linear regression) | Allows for modeling nonlinear (roughly parabolic) behavior at end of Perceived AI Dependency versus Anxiety Level During Exams. |
+| Split | 80% training (40,000) / 20% test (10,000) |  |
 
 Code: the encoding cells are at the top of each notebook in our [repository](https://github.com/ElectricTubaphone/CSE2600_Group_Project).
 
