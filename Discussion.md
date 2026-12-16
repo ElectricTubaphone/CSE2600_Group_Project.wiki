@@ -15,7 +15,7 @@
 | Issue | Why it matters | Fix |
 |---|---|---|
 | Different variables were used | The models used different collections of random variables, making results not perfectly comparable | Standardize random variables in another pass in the data. |
-| Random Forest wasn't well parameterized | Finding the parameters for the random forest model was somewhat rushed, and not given adequate care, ignored for most of the course of things. | Build the random forest model again and find parameters progressively. |
+| Random Forest wasn't well parameterized | Finding the parameters for the random forest model was somewhat rushed. | Build the random forest model again and find parameters progressively. |
 | Random forest was scored with **log loss** | Log loss is for yes/no outcomes; on a 1–10 rating it gave −86.6, which is meaningless | Use MSE on the out-of-bag predictions |
 | **Different random seeds** (6741 vs. 1234) | The models were tested on different students, so their errors are not strictly comparable | Use one seed for all models |
 
@@ -23,10 +23,10 @@ Code: [repository](https://github.com/ElectricTubaphone/CSE2600_Group_Project)
 
 ## Responsible use
 
-This model should not be used to monitor individual students. If reporting burnout could lead to penalties, students would stop reporting it honestly, and the ones who need help would go unnoticed. The right use is at the group level: directing tutoring and mental-health support where it is needed. Our results are also **associations, not causes**: burnout may lead to AI use, AI reliance may add to burnout, or something like workload may drive both.
+This model should not be used to monitor individual students. If reporting burnout could lead to penalties, students would stop reporting it honestly, and the ones who need help would go unnoticed. The right use is at the group level: directing tutoring. workshops for students,  and mental-health support where it is needed. Our results are also **associations, not causes**: burnout may lead to AI use, AI reliance may add to burnout, or something like workload may drive both.
 
 ## Future research
 
-1. **Which comes first, burnout or dependency?** Following the same students over several semesters would show the order.
+1. **Which comes first, burnout or dependency?** Following the same students over a period of time.
 2. **Do AI bans actually reduce dependency?** Comparing students before and after a school changes its policy would test the policy's effect directly.
 3. **Does it hold on real data?** Repeating the analysis on a documented survey of real students is the most important next step. Not that the data provided is certainly false. It only might be.
