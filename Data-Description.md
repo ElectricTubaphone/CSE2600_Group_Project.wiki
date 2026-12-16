@@ -16,7 +16,7 @@ We used **"AI Usage and Student Academic Performance Analysis"** from [Kaggle](h
 
 | Step | What we did | Why |
 |---|---|---|
-| Major | STEM=0, Medical=1, Business=2, Humanities=3, Arts=4 | Models need numbers |
+| Major | STEM=0, Medical=1, Business=2, Humanities=3, Arts=4 | Roughly ordinal data, seeing as the years progress one after the other. |
 | Year | Freshman=1 … Graduate=5 | Year has a natural order |
 | Burnout & policy | Linear regression and gradient boosting: yes/no indicator columns (baselines: Low burnout, Encouraged policy). Random forest: one ordered column (0, 1, 2) | Indicators give each level its own effect in a linear model; trees can split an ordered column at any level |
 | GPA change | `Post_Semester_GPA − Pre_Semester_GPA` | Separates how strong a student was from how their semester went |
