@@ -10,7 +10,7 @@ We used **"AI Usage and Student Academic Performance Analysis"** from [Kaggle](h
 
 **Outcome:** `Perceived_AI_Dependency`, a 1–10 self-rating (mean 3.50, median 3).
 
-**Why we left out the other AI-usage columns:** hours of AI use, number of tools and prompting skill are close to being measures of dependency themselves, so predicting dependency from them would be circular. They are also not things a school would normally know about a student.
+**Why we left out the other AI-usage columns:** hours of AI use, number of tools and prompting skill are not features that a school could reasonably ascertain about a student under the sorts of circumstances that these models might be used.
 
 ## Pre-processing
 
